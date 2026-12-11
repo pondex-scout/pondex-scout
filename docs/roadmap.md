@@ -9,11 +9,15 @@ This roadmap states what PONDEX Scout is working on next. Dates are given in day
 
 ## Day +2
 
-- **Holders at 0.5%+ dashboard** — A public view of holders at 0.5% and above, two days after launch, so concentration is visible early.
+These four parts arrive together in one update, on day +2:
+
+- **Connect wallet** — Connect a wallet to unlock the day +2 update.
+- **Private 0.5%+ holders dashboard** — A private view of holders at 0.5% and above, two days after launch, so concentration is visible early.
+- **Private Telegram access** — Access to the private Telegram.
+- **Early alerts** — Early alerts for every token scanned, as soon as it is reviewed.
 
 ## Next
 
-- **Telegram alerts** — Alerts for new verdicts, so the community sees them as soon as they are published.
 - **Later checks** — More re-checks over time, so verdicts stay honest as a Pons develops.
 
 ## What will not change
