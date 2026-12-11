@@ -1,16 +1,36 @@
-## Hi there 👋
+# PONDEX Scout
 
-<!--
-**pondex-scout/pondex-scout** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The Pons scout. Stamped first. Watched live.
 
-Here are some ideas to get you started:
+PONDEX Scout reviews new Pons on Robinhood Chain and records each verdict in public, before the community acts on it. The goal is a healthier, cleaner Pons community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What it measures
+
+- Whether a Pons is new, visible, and ready to review.
+- Whether its public information is complete and consistent.
+- How it behaves after launch, over time.
+
+## Verdicts
+
+- **STAMPED** — Reviewed and recorded in the public registry.
+- **CONFIRMED** — The review still holds on a later check.
+- **MANUFACTURED** — The review does not hold, or the evidence does not support it.
+
+## Score
+
+Each Pons receives a score based on the evidence available. The score is published with its coverage, so readers can see how much was reviewed and what was not.
+
+## Public registry
+
+Every verdict is published here, in the open, with its date and evidence. Nothing is hidden, and nothing is changed without a new entry.
+
+## Roadmap
+
+- **Day +2:** Holders at 0.5%+ dashboard.
+- **Next:** Telegram alerts for new verdicts.
+
+## Links
+
+- Website: https://pondex.xyz/
+- Documentation: https://pondex.xyz/docs
+- X: https://x.com/PondexIndex
