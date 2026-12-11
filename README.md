@@ -26,8 +26,8 @@ Every verdict is published here, in the open, with its date and evidence. Nothin
 
 ## Roadmap
 
-- **Day +2:** Holders at 0.5%+ dashboard.
-- **Next:** Telegram alerts for new verdicts.
+- **Day +2:** Connect wallet, a private 0.5%+ holders dashboard, access to the private Telegram, and early alerts for every token scanned — together in one update.
+- **Next:** Later checks over time, so verdicts stay honest as a Pons develops.
 
 ## Links
 
