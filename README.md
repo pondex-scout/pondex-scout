@@ -1,14 +1,16 @@
 # PONDEX Scout
 
-The Pons scout. Stamped first. Watched live.
+The Robinhood Chain scout. Stamped first. Watched live.
 
-PONDEX Scout reviews new Pons on Robinhood Chain and records each verdict in public, before the community acts on it. The goal is a healthier, cleaner Pons community.
+Every launch, every pool, from the first block.
+
+PONDEX Scout watches all of Robinhood Chain. It reviews new launches and pools as they appear and records each verdict in public, before the community acts on it. The goal is a healthier, cleaner L2.
 
 ## What it measures
 
-- Whether a Pons is new, visible, and ready to review.
+- Whether a launch is new, visible, and ready to review.
 - Whether its public information is complete and consistent.
-- How it behaves after launch, over time.
+- How the launch and its pool behave after launch, over time.
 
 ## Verdicts
 
@@ -18,16 +20,18 @@ PONDEX Scout reviews new Pons on Robinhood Chain and records each verdict in pub
 
 ## Score
 
-Each Pons receives a score based on the evidence available. The score is published with its coverage, so readers can see how much was reviewed and what was not.
+Each launch receives a score based on the evidence available. The score is published with its coverage, so readers can see how much was reviewed and what was not.
 
 ## Public registry
 
-Every verdict is published here, in the open, with its date and evidence. Nothing is hidden, and nothing is changed without a new entry.
+Every verdict is published in the open, with its date and evidence, so anyone can check the record.
 
 ## Roadmap
 
-- **Day +2:** Connect wallet, a private 0.5%+ holders dashboard, access to the private Telegram, and early alerts for every token scanned — together in one update.
-- **Next:** Later checks over time, so verdicts stay honest as a Pons develops.
+- **Day +2:** Connect wallet, a private 0.5%+ holders dashboard, access to the private Telegram, and early alerts.
+- **Next:** Later checks over time, so verdicts stay honest as a launch develops.
+
+Progress is recorded in the [build log](docs/build-log.md).
 
 ## Links
 
