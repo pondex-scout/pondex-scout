@@ -1,6 +1,8 @@
 # Stamps
 
-A stamp is a public record of a review. Each stamp states what was reviewed, when, and what the verdict was.
+Every launch, every pool, from the first block.
+
+A stamp is a public record of a review. PONDEX Scout stamps launches and pools across all of Robinhood Chain, and each stamp states what was reviewed, when, and what the verdict was.
 
 ## Verdicts
 
@@ -12,7 +14,7 @@ A stamp is a public record of a review. Each stamp states what was reviewed, whe
 
 ## What a stamp contains
 
-- The Pons reviewed.
+- The launch and pool reviewed.
 - The date of the review.
 - The verdict.
 - The evidence behind it.
@@ -22,10 +24,13 @@ A stamp is a public record of a review. Each stamp states what was reviewed, whe
 
 - Stamps are never edited in place.
 - A later check publishes a new stamp, even when the verdict stays the same.
-- The full history stays public, so anyone can follow how a Pons was judged over time.
+- The full history stays public, so anyone can follow how a launch was judged over time.
+
+A stamp is a record, not a recommendation. It describes a launch at the time it was checked, and conditions can change after that.
 
 ## Read next
 
 - [Methodology](methodology.md)
 - [Scoring](scoring.md)
 - [Roadmap](roadmap.md)
+- [Build log](build-log.md)
