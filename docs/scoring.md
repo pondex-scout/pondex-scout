@@ -1,12 +1,14 @@
 # Scoring
 
-Each Pons receives a score based on the evidence available at the time of review. The score is always published with its coverage, so readers can see how much was reviewed and what was not.
+Every launch, every pool, from the first block.
+
+Each launch on Robinhood Chain receives a score based on the evidence available at the time of review. The score is always published with its coverage, so readers can see how much was reviewed and what was not.
 
 ## What the score reflects
 
 - **Completeness** — How much of the public information needed for a review is actually available.
 - **Consistency** — Whether that information agrees with itself and with what is visible on chain.
-- **Behaviour** — How the Pons has behaved since launch, when later checks are available.
+- **Behaviour** — How the launch and its pool have behaved since launch, when later checks are available.
 
 ## Coverage
 
@@ -27,3 +29,4 @@ Coverage states how much of the review was possible:
 - [Methodology](methodology.md)
 - [Stamps](stamps.md)
 - [Roadmap](roadmap.md)
+- [Build log](build-log.md)
